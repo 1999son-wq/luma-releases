@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.1.3",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/latest",
+    "latestVersion": "0.1.4",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.4",
     "platforms": {
       "mac": {
-        "version": "0.1.3",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.3/LUMA-Manager-0.1.3-mac.zip",
-        "sha256": "d162d3f641a55a6756c7629f29b95224f9b8cde82af00e15ca18359fa0c9ec1c",
-        "size": 217238539
+        "version": "0.1.4",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.4/LUMA-Manager-0.1.4-mac.zip",
+        "sha256": "1b32173ed35345ccd08bbf07af0377ad050bfd770858e5d1f61b7eb73c75e948",
+        "size": 217162455
       },
       "win": {
-        "version": "0.1.3",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.3/LUMA-Manager-Setup-0.1.3.exe",
-        "sha256": "b98b6ae98499a247b93f792acad98be05c3fadc3939f5782399e0c75d70a8a10",
-        "size": 121432921
+        "version": "0.1.4",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.4/LUMA-Manager-Setup-0.1.4.exe",
+        "sha256": "40dd0750510ae72a10598c0117aaf0e40ca42d75fafa04575118a1a774266411",
+        "size": 121498441
       }
     },
     "releaseNotes": {
-      "ko": "Windows에서 After Effects 플러그인 설치 시 관리자 권한을 제대로 요청합니다 (설치 오류 수정). Render Manager(별도 프로그램)도 설치할 수 있습니다.",
-      "en": "Windows: After Effects plug-in installs now ask for administrator rights correctly (fixes an install error). Render Manager (standalone app) can be installed too.",
-      "ja": "Windows で After Effects プラグインのインストール時に管理者権限を正しく要求するよう修正しました。Render Manager（単体アプリ）もインストールできます。"
+      "ko": "창 닫기·최소화 버튼을 앱 상단바에 통합하고, 새 LUMA Works 로고와 앱 아이콘을 적용했습니다. LUMA Cel Smear도 설치할 수 있습니다.",
+      "en": "Window controls now sit in the app's top bar, with the new LUMA Works logo and app icon. LUMA Cel Smear can be installed too.",
+      "ja": "ウィンドウの閉じる・最小化ボタンをアプリのトップバーに統合し、新しい LUMA Works ロゴとアプリアイコンを適用しました。LUMA Cel Smear もインストールできます。"
     }
   },
   "plugins": [
@@ -283,7 +283,7 @@
       }
     }
   ],
-  "serial": 13,
+  "serial": 14,
   "apps": [
     {
       "id": "render-manager",

@@ -32,19 +32,19 @@
         "en": "Color grading plug-in with a stackable editor panel: film looks, glow, VHS and 40+ effects.",
         "ja": "フィルムルック、グロー、VHS など 44 種類のエフェクトを重ねて使えるカラーグレーディングプラグインとエディターパネル。"
       },
-      "version": "1.0.13",
+      "version": "1.0.14",
       "releaseNotes": {
-        "ko": "새 효과 Dot Screen(하프톤·디더·픽셀화) 추가. 큰 컴포지션에서 AE가 \"unsupported frame size\" 오류를 내던 문제 수정.",
-        "en": "New Dot Screen effect (halftone, dither, pixelate). Fixed the \"unsupported frame size\" error in large compositions.",
-        "ja": "新エフェクト Dot Screen（ハーフトーン・ディザ・ピクセル化）を追加。大きなコンポジションで発生していた \"unsupported frame size\" エラーを修正。"
+        "ko": "버튼을 눌러도 파란색·흰색 테두리가 생기지 않습니다. 일부 합성에서 나던 \"unsupported frame size\" 오류와 Edge Softness 반경 문제를 고쳤습니다.",
+        "en": "No more blue/white focus box when clicking buttons. Fixed the \"unsupported frame size\" error in some compositions and the Edge Softness radius.",
+        "ja": "ボタンを押しても青・白の枠が出なくなりました。一部のコンポジションで出ていた \"unsupported frame size\" エラーと Edge Softness の半径を修正しました。"
       },
       "platforms": {
         "mac": {
-          "version": "1.0.13",
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.13/LUMAColor-AE2024-mac-1.0.13.zip",
-          "sha256": "a4da45a38e54cfcb9714b989e42a9c026f7e1b0d1fff6443ba064de86ccca03e",
-          "size": 371603,
-          "root": "LUMAColor-AE2024-mac-1.0.13",
+          "version": "1.0.14",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.14/LUMAColor-AE2024-mac-1.0.14.zip",
+          "sha256": "71b958b9f9d52d8891397b2fd8edeb11b7e309af4a1161e6714b18946e0a9fd5",
+          "size": 372330,
+          "root": "LUMAColor-AE2024-mac-1.0.14",
           "components": [
             {
               "type": "ae-plugin",
@@ -65,10 +65,10 @@
           ]
         },
         "win": {
-          "version": "1.0.13",
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.13/LUMAColor-Windows-x64-1.0.13.zip",
-          "sha256": "aa40098a9ac238e66f30fdce2b32024f7561d6039a7bdfb9d5ff21bc3f392135",
-          "size": 636811,
+          "version": "1.0.14",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.14/LUMAColor-Windows-x64-1.0.14.zip",
+          "sha256": "362158697e1445c17f10a436049bd591165b4e0d743f537e24843fe0b4cd606e",
+          "size": 646274,
           "components": [
             {
               "type": "ae-plugin",
@@ -87,7 +87,7 @@
               }
             }
           ],
-          "root": "LUMAColor-Windows-x64-1.0.13"
+          "root": "LUMAColor-Windows-x64-1.0.14"
         }
       }
     },
@@ -283,7 +283,7 @@
       }
     }
   ],
-  "serial": 16,
+  "serial": 17,
   "apps": [
     {
       "id": "render-manager",

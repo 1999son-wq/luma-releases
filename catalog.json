@@ -71,7 +71,133 @@
           "root": "LUMAColor-Windows-x64-1.0.13"
         }
       }
+    },
+    {
+      "id": "luma-text-fill",
+      "name": "LUMA Text Fill",
+      "description": {
+        "ko": "텍스트·셰이프 레이어 채우기와 획 스택 플러그인.",
+        "en": "Fill and stroke-stack plug-in for text and shape layers.",
+        "ja": "テキスト・シェイプレイヤーの塗りとストロークスタックプラグイン。"
+      },
+      "version": "1.8.0",
+      "platforms": {
+        "mac": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-text-fill-v1.8.0/LUMATextFill-mac-1.8.0.zip",
+          "sha256": "0c54387e1363bd129212126f4e00dad49207fb85b4f7f95054ec99314b71de6a",
+          "size": 153016,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMA Text Fill.plugin"
+            }
+          ],
+          "version": "1.8.0",
+          "root": "LUMATextFill-mac-1.8.0"
+        },
+        "win": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-text-fill-v1.8.0/LUMATextFill-win-1.8.0.zip",
+          "sha256": "2a83e4c79f69adba1247e28f2033c9ac70aeddbecf983a3417472036c7ca04a3",
+          "size": 394084,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMA Text Fill.aex"
+            }
+          ],
+          "version": "1.8.0",
+          "root": "LUMATextFill-win-1.8.0"
+        }
+      }
+    },
+    {
+      "id": "mykit",
+      "name": "MyKit",
+      "description": {
+        "ko": "클립보드의 이미지·벡터·파일을 After Effects에 바로 붙여넣는 패널 (macOS).",
+        "en": "Paste images, vectors and files from the clipboard straight into After Effects (macOS).",
+        "ja": "クリップボードの画像・ベクター・ファイルを After Effects に直接ペーストするパネル（macOS）。"
+      },
+      "version": "0.1.0",
+      "platforms": {
+        "mac": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.1.0/MyKit-mac-0.1.0.zip",
+          "sha256": "ad8a07158b06c618813ad4339c0360b75bc76ad779797b75d6a1b224fb808187",
+          "size": 79482,
+          "root": "MyKit-mac-0.1.0",
+          "components": [
+            {
+              "type": "scriptui-panel",
+              "source": "MyKit Paste.jsx"
+            },
+            {
+              "type": "scriptui-panel",
+              "source": "MyKit_lib.jsxinc"
+            },
+            {
+              "type": "user-files",
+              "source": "clipkit",
+              "dest": "MyKit/bin/clipkit"
+            }
+          ],
+          "version": "0.1.0"
+        }
+      }
+    },
+    {
+      "id": "luma-particles",
+      "name": "Luma Particles",
+      "description": {
+        "ko": "빛(루마)에 반응해 움직이는 GPU 파티클 플러그인과 패널. 미리보기 버전입니다.",
+        "en": "GPU particle plug-in and panel driven by light (luma). Preview release.",
+        "ja": "光（ルマ）に反応して動く GPU パーティクルプラグインとパネル。プレビュー版です。"
+      },
+      "version": "0.1.0",
+      "platforms": {
+        "mac": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-particles-v0.1.0/LumaParticles-mac-0.1.0.zip",
+          "sha256": "ea6f0ebc939642c30ae7808e7b31df3e5f2ea59977b6348640a8c100a0676216",
+          "size": 750573,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LumaParticles.plugin"
+            },
+            {
+              "type": "cep-extension",
+              "source": "com.luma.particles.panel",
+              "cepVersions": [
+                11,
+                12
+              ]
+            }
+          ],
+          "version": "0.1.0",
+          "root": "LumaParticles-mac-0.1.0"
+        },
+        "win": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-particles-v0.1.0/LumaParticles-win-0.1.0.zip",
+          "sha256": "e831ab5869b7a1e603387b0dd1c9d068088e06269135822c5d1bb628225244db",
+          "size": 799336,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LumaParticles.aex"
+            },
+            {
+              "type": "cep-extension",
+              "source": "com.luma.particles.panel",
+              "cepVersions": [
+                11,
+                12
+              ]
+            }
+          ],
+          "version": "0.1.0",
+          "root": "LumaParticles-win-0.1.0"
+        }
+      }
     }
   ],
-  "serial": 2
+  "serial": 7
 }

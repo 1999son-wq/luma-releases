@@ -243,9 +243,47 @@
           "root": "LumaParticles-win-0.1.0"
         }
       }
+    },
+    {
+      "id": "luma-cel-smear",
+      "name": "LUMA Cel Smear",
+      "description": {
+        "ko": "레이어 움직임을 자동으로 읽어 색을 섞지 않는 셀 애니메이션식 스미어(모션 블러)를 그리는 이펙트.",
+        "en": "Cel-animation style smear (motion blur) that reads layer motion automatically and never mixes colours.",
+        "ja": "レイヤーの動きを自動で読み取り、色を混ぜないセルアニメ風スミア（モーションブラー）を描くエフェクト。"
+      },
+      "version": "0.3.6",
+      "platforms": {
+        "mac": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-cel-smear-v0.3.6/LUMACelSmear-mac-0.3.6.zip",
+          "sha256": "b1b478d51759efd6066dab4242d02a074500a300962eded05d4b8d68da9ac6fe",
+          "size": 82046,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMA Cel Smear.plugin"
+            }
+          ],
+          "version": "0.3.6",
+          "root": "LUMACelSmear-mac-0.3.6"
+        },
+        "win": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-cel-smear-v0.3.6/LUMACelSmear-win-0.3.6.zip",
+          "sha256": "e01e6a391a9a4a2ef68e2ec2c8299e37933fc228424f56595176d1704c75ee15",
+          "size": 128103,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMACelSmear.aex"
+            }
+          ],
+          "version": "0.3.6",
+          "root": "LUMACelSmear-win-0.3.6"
+        }
+      }
     }
   ],
-  "serial": 12,
+  "serial": 13,
   "apps": [
     {
       "id": "render-manager",

@@ -131,41 +131,68 @@
     },
     {
       "id": "mykit",
-      "name": "MyKit",
+      "name": "LUMA Toolkit",
       "description": {
-        "ko": "클립보드의 이미지·벡터·파일을 After Effects에 바로 붙여넣는 패널 (macOS).",
-        "en": "Paste images, vectors and files from the clipboard straight into After Effects (macOS).",
-        "ja": "クリップボードの画像・ベクター・ファイルを After Effects に直接ペーストするパネル（macOS）。"
+        "ko": "클립보드의 이미지·벡터·파일을 After Effects에 바로 붙여넣는 패널 (예전 이름 MyKit).",
+        "en": "Paste images, vectors and files from the clipboard straight into After Effects (formerly MyKit).",
+        "ja": "クリップボードの画像・ベクター・ファイルを After Effects に直接ペーストするパネル（旧名 MyKit）。"
       },
-      "version": "0.1.0",
+      "version": "0.2.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.1.0/MyKit-mac-0.1.0.zip",
-          "sha256": "ad8a07158b06c618813ad4339c0360b75bc76ad779797b75d6a1b224fb808187",
-          "size": 79482,
-          "root": "MyKit-mac-0.1.0",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-toolkit-v0.2.0/LUMAToolkit-mac-0.2.0.zip",
+          "sha256": "df95fd959818a694accd727ad66b9eb47dff933208d43f6c9e91069af003175e",
+          "size": 80172,
+          "version": "0.2.0",
+          "root": "LUMAToolkit-mac-0.2.0",
           "components": [
             {
               "type": "scriptui-panel",
-              "source": "MyKit Paste.jsx"
+              "source": "LUMA Toolkit.jsx"
             },
             {
               "type": "scriptui-panel",
-              "source": "MyKit_lib.jsxinc"
+              "source": "LUMA_Toolkit_lib.jsxinc"
             },
             {
               "type": "user-files",
               "source": "clipkit",
-              "dest": "MyKit/bin/clipkit"
+              "dest": "LUMA Toolkit/bin/clipkit"
             }
-          ],
-          "version": "0.1.0"
+          ]
+        },
+        "win": {
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-toolkit-v0.2.0/LUMAToolkit-win-0.2.0.zip",
+          "sha256": "108d9bee6e6d4523aa36ba4e1202359b643e8bd836d80b8e99d97e5fa73cac19",
+          "size": 10568,
+          "version": "0.2.0",
+          "root": "LUMAToolkit-win-0.2.0",
+          "components": [
+            {
+              "type": "scriptui-panel",
+              "source": "LUMA Toolkit.jsx"
+            },
+            {
+              "type": "scriptui-panel",
+              "source": "LUMA_Toolkit_lib.jsxinc"
+            },
+            {
+              "type": "user-files",
+              "source": "clipkit.ps1",
+              "dest": "LUMA Toolkit/bin/clipkit.ps1"
+            }
+          ]
         }
+      },
+      "releaseNotes": {
+        "ko": "이름을 LUMA Toolkit으로 바꾸고 Windows를 지원합니다. 패널은 Window > LUMA Toolkit.jsx 에 있습니다.",
+        "en": "Renamed to LUMA Toolkit, now on Windows too. Open it from Window > LUMA Toolkit.jsx.",
+        "ja": "名前を LUMA Toolkit に変更し、Windows に対応しました。Window > LUMA Toolkit.jsx から開きます。"
       }
     },
     {
       "id": "luma-particles",
-      "name": "Luma Particles",
+      "name": "LUMA Particles",
       "description": {
         "ko": "빛(루마)에 반응해 움직이는 GPU 파티클 플러그인과 패널. 미리보기 버전입니다.",
         "en": "GPU particle plug-in and panel driven by light (luma). Preview release.",
@@ -218,7 +245,7 @@
       }
     }
   ],
-  "serial": 11,
+  "serial": 12,
   "apps": [
     {
       "id": "render-manager",

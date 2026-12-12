@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.1.5",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.5",
+    "latestVersion": "0.1.6",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.6",
     "platforms": {
       "mac": {
-        "version": "0.1.5",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.5/LUMA-Manager-0.1.5-mac.zip",
-        "sha256": "32ed41d365a4ca51ee6dae26040638a2143541000de37680dbfab267782c402b",
-        "size": 217166072
+        "version": "0.1.6",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.6/LUMA-Manager-0.1.6-mac.zip",
+        "sha256": "206c25a58dabe7c23360ce66639501d366ca8aa532e17aa09f119169cae8e6c4",
+        "size": 217228407
       },
       "win": {
-        "version": "0.1.5",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.5/LUMA-Manager-Setup-0.1.5.exe",
-        "sha256": "0cf203f57df7399ce800ca4745fce2fdaab60fd86595944ce6aab8964a961dc2",
-        "size": 121501830
+        "version": "0.1.6",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.6/LUMA-Manager-Setup-0.1.6.exe",
+        "sha256": "c5900fa99f35e40fabeb2f4a1438041f0bce4bdf6229c46ec78cb89fa71a59e6",
+        "size": 121502008
       }
     },
     "releaseNotes": {
-      "ko": "오류가 나면 \"오류 정보 복사\" 버튼으로 문제 확인용 정보를 복사해 보낼 수 있습니다. 사용자 이름은 지워집니다.",
-      "en": "When something fails, \"Copy error info\" copies the details needed to look into it. Your user name is removed.",
-      "ja": "エラー時に「エラー情報をコピー」で調査用の情報をコピーして送れます。ユーザー名は削除されます。"
+      "ko": "서명 키 백업 지원 (보안 강화)",
+      "en": "Supports a backup signing key (security)",
+      "ja": "署名キーのバックアップに対応（セキュリティ強化）"
     }
   },
   "plugins": [
@@ -283,7 +283,7 @@
       }
     }
   ],
-  "serial": 15,
+  "serial": 16,
   "apps": [
     {
       "id": "render-manager",

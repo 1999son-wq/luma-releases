@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.1.6",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.6",
+    "latestVersion": "0.1.7",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.7",
     "platforms": {
       "mac": {
-        "version": "0.1.6",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.6/LUMA-Manager-0.1.6-mac.zip",
-        "sha256": "206c25a58dabe7c23360ce66639501d366ca8aa532e17aa09f119169cae8e6c4",
-        "size": 217228407
+        "version": "0.1.7",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.7/LUMA-Manager-0.1.7-mac.zip",
+        "sha256": "78d19f6d33494deeff307b69804937e9ee69fc7691956be9d48706a1d1feaabd",
+        "size": 217229072
       },
       "win": {
-        "version": "0.1.6",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.6/LUMA-Manager-Setup-0.1.6.exe",
-        "sha256": "c5900fa99f35e40fabeb2f4a1438041f0bce4bdf6229c46ec78cb89fa71a59e6",
-        "size": 121502008
+        "version": "0.1.7",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.7/LUMA-Manager-Setup-0.1.7.exe",
+        "sha256": "4d33d0db838c6e1554c497683da7c2d18998d9243c6f768580330b1c6186717c",
+        "size": 121502580
       }
     },
     "releaseNotes": {
@@ -291,7 +291,7 @@
       }
     }
   ],
-  "serial": 18,
+  "serial": 19,
   "apps": [
     {
       "id": "render-manager",

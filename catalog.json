@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.1.4",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.4",
+    "latestVersion": "0.1.5",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.1.5",
     "platforms": {
       "mac": {
-        "version": "0.1.4",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.4/LUMA-Manager-0.1.4-mac.zip",
-        "sha256": "1b32173ed35345ccd08bbf07af0377ad050bfd770858e5d1f61b7eb73c75e948",
-        "size": 217162455
+        "version": "0.1.5",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.5/LUMA-Manager-0.1.5-mac.zip",
+        "sha256": "32ed41d365a4ca51ee6dae26040638a2143541000de37680dbfab267782c402b",
+        "size": 217166072
       },
       "win": {
-        "version": "0.1.4",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.4/LUMA-Manager-Setup-0.1.4.exe",
-        "sha256": "40dd0750510ae72a10598c0117aaf0e40ca42d75fafa04575118a1a774266411",
-        "size": 121498441
+        "version": "0.1.5",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.5/LUMA-Manager-Setup-0.1.5.exe",
+        "sha256": "0cf203f57df7399ce800ca4745fce2fdaab60fd86595944ce6aab8964a961dc2",
+        "size": 121501830
       }
     },
     "releaseNotes": {
-      "ko": "창 닫기·최소화 버튼을 앱 상단바에 통합하고, 새 LUMA Works 로고와 앱 아이콘을 적용했습니다. LUMA Cel Smear도 설치할 수 있습니다.",
-      "en": "Window controls now sit in the app's top bar, with the new LUMA Works logo and app icon. LUMA Cel Smear can be installed too.",
-      "ja": "ウィンドウの閉じる・最小化ボタンをアプリのトップバーに統合し、新しい LUMA Works ロゴとアプリアイコンを適用しました。LUMA Cel Smear もインストールできます。"
+      "ko": "오류가 나면 \"오류 정보 복사\" 버튼으로 문제 확인용 정보를 복사해 보낼 수 있습니다. 사용자 이름은 지워집니다.",
+      "en": "When something fails, \"Copy error info\" copies the details needed to look into it. Your user name is removed.",
+      "ja": "エラー時に「エラー情報をコピー」で調査用の情報をコピーして送れます。ユーザー名は削除されます。"
     }
   },
   "plugins": [
@@ -283,7 +283,7 @@
       }
     }
   ],
-  "serial": 14,
+  "serial": 15,
   "apps": [
     {
       "id": "render-manager",

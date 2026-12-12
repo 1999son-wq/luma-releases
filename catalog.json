@@ -133,18 +133,18 @@
       "id": "mykit",
       "name": "LUMA Toolkit",
       "description": {
-        "ko": "클립보드의 이미지·벡터·파일을 After Effects에 바로 붙여넣는 패널 (예전 이름 MyKit).",
-        "en": "Paste images, vectors and files from the clipboard straight into After Effects (formerly MyKit).",
-        "ja": "クリップボードの画像・ベクター・ファイルを After Effects に直接ペーストするパネル（旧名 MyKit）。"
+        "ko": "After Effects 작업 패널: 레이어 만들기, 이징과 커브 그래프, 정렬, 시간, 색 팔레트, 클립보드 붙여넣기.",
+        "en": "After Effects work panel: create layers, easing and curve graph, layout, timing, colour palette, clipboard paste.",
+        "ja": "After Effects 作業パネル：レイヤー作成、イージングとカーブグラフ、整列、タイミング、カラーパレット、クリップボード貼り付け。"
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-toolkit-v0.2.0/LUMAToolkit-mac-0.2.0.zip",
-          "sha256": "df95fd959818a694accd727ad66b9eb47dff933208d43f6c9e91069af003175e",
-          "size": 80172,
-          "version": "0.2.0",
-          "root": "LUMAToolkit-mac-0.2.0",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.3.0/LUMAToolkit-mac-0.3.0.zip",
+          "sha256": "482a8e95700a3344409a33625f85cb40928efcc6f02bf579e32b06e71aeea905",
+          "size": 166702,
+          "version": "0.3.0",
+          "root": "LUMAToolkit-mac-0.3.0",
           "components": [
             {
               "type": "scriptui-panel",
@@ -152,21 +152,25 @@
             },
             {
               "type": "scriptui-panel",
-              "source": "LUMA_Toolkit_lib.jsxinc"
+              "source": "MyKit_lib.jsxinc"
+            },
+            {
+              "type": "scriptui-panel",
+              "source": "MyKit_aftereffects.jsxinc"
             },
             {
               "type": "user-files",
               "source": "clipkit",
-              "dest": "LUMA Toolkit/bin/clipkit"
+              "dest": "MyKit/bin/clipkit"
             }
           ]
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-toolkit-v0.2.0/LUMAToolkit-win-0.2.0.zip",
-          "sha256": "108d9bee6e6d4523aa36ba4e1202359b643e8bd836d80b8e99d97e5fa73cac19",
-          "size": 10568,
-          "version": "0.2.0",
-          "root": "LUMAToolkit-win-0.2.0",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.3.0/LUMAToolkit-win-0.3.0.zip",
+          "sha256": "c117fa567cb9edc70ce2583e35d9422a91714e17334ae7c5f03c3b203379d69c",
+          "size": 66394022,
+          "version": "0.3.0",
+          "root": "LUMAToolkit-win-0.3.0",
           "components": [
             {
               "type": "scriptui-panel",
@@ -174,20 +178,24 @@
             },
             {
               "type": "scriptui-panel",
-              "source": "LUMA_Toolkit_lib.jsxinc"
+              "source": "MyKit_lib.jsxinc"
+            },
+            {
+              "type": "scriptui-panel",
+              "source": "MyKit_aftereffects.jsxinc"
             },
             {
               "type": "user-files",
-              "source": "clipkit.ps1",
-              "dest": "LUMA Toolkit/bin/clipkit.ps1"
+              "source": "clipkit.exe",
+              "dest": "MyKit/bin/clipkit.exe"
             }
           ]
         }
       },
       "releaseNotes": {
-        "ko": "이름을 LUMA Toolkit으로 바꾸고 Windows를 지원합니다. 패널은 Window > LUMA Toolkit.jsx 에 있습니다.",
-        "en": "Renamed to LUMA Toolkit, now on Windows too. Open it from Window > LUMA Toolkit.jsx.",
-        "ja": "名前を LUMA Toolkit に変更し、Windows に対応しました。Window > LUMA Toolkit.jsx から開きます。"
+        "ko": "새 패널: 만들기·애니메이트·그래프·정렬·시간·색 탭, 커브 그래프, 컬러 휠, 한/일/영 언어 설정. 패널은 Window > LUMA Toolkit.jsx 에 있습니다.",
+        "en": "New panel: Create, Animate, Graph, Layout, Time and Color tabs, a curve graph, a colour wheel and a language setting. Open it from Window > LUMA Toolkit.jsx.",
+        "ja": "新しいパネル：作成・アニメート・グラフ・整列・時間・カラーのタブ、カーブグラフ、カラーホイール、言語設定。Window > LUMA Toolkit.jsx から開きます。"
       }
     },
     {
@@ -283,7 +291,7 @@
       }
     }
   ],
-  "serial": 17,
+  "serial": 18,
   "apps": [
     {
       "id": "render-manager",

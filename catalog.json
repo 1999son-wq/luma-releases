@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.1.2",
+    "latestVersion": "0.1.3",
     "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/latest",
     "platforms": {
       "mac": {
-        "version": "0.1.2",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.2/LUMA-Manager-0.1.2-mac.zip",
-        "sha256": "0b6dbb947dc6f5df966a4f2a2b1bff87ace4d03ddc4ac7de73f492e694aa0488",
-        "size": 217238452
+        "version": "0.1.3",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.3/LUMA-Manager-0.1.3-mac.zip",
+        "sha256": "d162d3f641a55a6756c7629f29b95224f9b8cde82af00e15ca18359fa0c9ec1c",
+        "size": 217238539
       },
       "win": {
-        "version": "0.1.2",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.2/LUMA-Manager-Setup-0.1.2.exe",
-        "sha256": "e91db8f5709c53a5ab56932c205794d572c010c8ae2e7c7fe746279ceb5e3959",
-        "size": 121432783
+        "version": "0.1.3",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.1.3/LUMA-Manager-Setup-0.1.3.exe",
+        "sha256": "b98b6ae98499a247b93f792acad98be05c3fadc3939f5782399e0c75d70a8a10",
+        "size": 121432921
       }
     },
     "releaseNotes": {
-      "ko": "Render Manager(별도 프로그램)를 설치할 수 있습니다. 설치된 프로그램은 바로 열 수 있습니다.",
-      "en": "Render Manager (standalone app) can now be installed and opened from LUMA Manager.",
-      "ja": "Render Manager（単体アプリ）をインストールして開けるようになりました。"
+      "ko": "Windows에서 After Effects 플러그인 설치 시 관리자 권한을 제대로 요청합니다 (설치 오류 수정). Render Manager(별도 프로그램)도 설치할 수 있습니다.",
+      "en": "Windows: After Effects plug-in installs now ask for administrator rights correctly (fixes an install error). Render Manager (standalone app) can be installed too.",
+      "ja": "Windows で After Effects プラグインのインストール時に管理者権限を正しく要求するよう修正しました。Render Manager（単体アプリ）もインストールできます。"
     }
   },
   "plugins": [
@@ -218,7 +218,7 @@
       }
     }
   ],
-  "serial": 10,
+  "serial": 11,
   "apps": [
     {
       "id": "render-manager",

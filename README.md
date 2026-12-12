@@ -5,6 +5,7 @@ Download catalog for **LUMA Manager**, the installer and updater for LUMA plug-i
 - `catalog.json`: the list of available plug-ins, versions and download links.
 - `catalog.json.sig`: the Ed25519 signature of `catalog.json`. LUMA Manager refuses a catalog that is not signed with the publisher's key.
 - [Releases](https://github.com/1999son-wq/luma-releases/releases): plug-in packages (ZIP) and LUMA Manager installers.
+- [INSTALL.md](INSTALL.md): how to install LUMA Manager (한국어 / English / 日本語).
 
 Install plug-ins with LUMA Manager rather than downloading the ZIP files directly. The manager checks each file's SHA-256 against the signed catalog before it installs anything.
 

@@ -44,9 +44,34 @@
               }
             }
           ]
+        },
+        "win": {
+          "version": "1.0.13",
+          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.13/LUMAColor-Windows-x64-1.0.13.zip",
+          "sha256": "aa40098a9ac238e66f30fdce2b32024f7561d6039a7bdfb9d5ff21bc3f392135",
+          "size": 636811,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMAColor.aex"
+            },
+            {
+              "type": "cep-extension",
+              "source": "LUMAColorPanel",
+              "cepVersions": [
+                11,
+                12
+              ],
+              "versionProbe": {
+                "file": "CSXS/manifest.xml",
+                "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+              }
+            }
+          ],
+          "root": "LUMAColor-Windows-x64-1.0.13"
         }
       }
     }
   ],
-  "serial": 1
+  "serial": 2
 }

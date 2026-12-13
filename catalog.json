@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.2.1",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.2.1",
+    "latestVersion": "0.2.2",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.2.2",
     "platforms": {
       "mac": {
-        "version": "0.2.1",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.1/LUMA-Manager-0.2.1-mac.zip",
-        "sha256": "bd4498f10818fb65c308f9bc53471218ff069d563c7f62cae7a6fb01a22db248",
-        "size": 217247400
+        "version": "0.2.2",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.2/LUMA-Manager-0.2.2-mac.zip",
+        "sha256": "5de913ec1013fa1a6bb5d8ed9ecc43444123249c5d3ec6375bdee8135b5ce98a",
+        "size": 217248348
       },
       "win": {
-        "version": "0.2.1",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.1/LUMA-Manager-Setup-0.2.1.exe",
-        "sha256": "d4f67812d9d8e814f61237e44938e00d4d4e9742f8966e6677d0f04e5a31d45c",
-        "size": 121463454
+        "version": "0.2.2",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.2/LUMA-Manager-Setup-0.2.2.exe",
+        "sha256": "aae75a97d08fe1fc6bbf212caab4841825991592d54edf083dc48e20e47df90c",
+        "size": 121464371
       }
     },
     "releaseNotes": {
-      "ko": "라이선스 등록이 추가되었습니다",
-      "en": "Adds license registration",
-      "ja": "ライセンス登録を追加しました"
+      "ko": "서명된 CEP 패널은 디버그 모드(PlayerDebugMode) 동의 없이 설치합니다. 서명 없는 패널이 남지 않으면 디버그 모드를 다시 끕니다.",
+      "en": "Signed CEP panels install without asking to enable PlayerDebugMode, and it is turned off again once no unsigned panel is left.",
+      "ja": "署名済みの CEP パネルは PlayerDebugMode の確認なしでインストールされます。未署名パネルがなくなると再びオフにします。"
     }
   },
   "plugins": [
@@ -296,7 +296,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 23,
+  "serial": 24,
   "apps": [
     {
       "id": "render-manager",

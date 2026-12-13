@@ -41,7 +41,7 @@
       "platforms": {
         "mac": {
           "version": "1.0.14",
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.14/LUMAColor-AE2024-mac-1.0.14.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.14.zip",
           "sha256": "71b958b9f9d52d8891397b2fd8edeb11b7e309af4a1161e6714b18946e0a9fd5",
           "size": 372330,
           "root": "LUMAColor-AE2024-mac-1.0.14",
@@ -66,7 +66,7 @@
         },
         "win": {
           "version": "1.0.14",
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-color-v1.0.14/LUMAColor-Windows-x64-1.0.14.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.14.zip",
           "sha256": "362158697e1445c17f10a436049bd591165b4e0d743f537e24843fe0b4cd606e",
           "size": 646274,
           "components": [
@@ -89,7 +89,8 @@
           ],
           "root": "LUMAColor-Windows-x64-1.0.14"
         }
-      }
+      },
+      "minManagerVersion": "0.2.0"
     },
     {
       "id": "luma-text-fill",
@@ -102,7 +103,7 @@
       "version": "1.8.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-text-fill-v1.8.0/LUMATextFill-mac-1.8.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-mac-1.8.0.zip",
           "sha256": "0c54387e1363bd129212126f4e00dad49207fb85b4f7f95054ec99314b71de6a",
           "size": 153016,
           "components": [
@@ -115,7 +116,7 @@
           "root": "LUMATextFill-mac-1.8.0"
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-text-fill-v1.8.0/LUMATextFill-win-1.8.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-win-1.8.0.zip",
           "sha256": "2a83e4c79f69adba1247e28f2033c9ac70aeddbecf983a3417472036c7ca04a3",
           "size": 394084,
           "components": [
@@ -127,7 +128,8 @@
           "version": "1.8.0",
           "root": "LUMATextFill-win-1.8.0"
         }
-      }
+      },
+      "minManagerVersion": "0.2.0"
     },
     {
       "id": "mykit",
@@ -140,7 +142,7 @@
       "version": "0.3.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.3.0/LUMAToolkit-mac-0.3.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-mac-0.3.0.zip",
           "sha256": "482a8e95700a3344409a33625f85cb40928efcc6f02bf579e32b06e71aeea905",
           "size": 166702,
           "version": "0.3.0",
@@ -166,7 +168,7 @@
           ]
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/mykit-v0.3.0/LUMAToolkit-win-0.3.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-win-0.3.0.zip",
           "sha256": "c117fa567cb9edc70ce2583e35d9422a91714e17334ae7c5f03c3b203379d69c",
           "size": 66394022,
           "version": "0.3.0",
@@ -196,7 +198,8 @@
         "ko": "새 패널: 만들기·애니메이트·그래프·정렬·시간·색 탭, 커브 그래프, 컬러 휠, 한/일/영 언어 설정. 패널은 Window > LUMA Toolkit.jsx 에 있습니다.",
         "en": "New panel: Create, Animate, Graph, Layout, Time and Color tabs, a curve graph, a colour wheel and a language setting. Open it from Window > LUMA Toolkit.jsx.",
         "ja": "新しいパネル：作成・アニメート・グラフ・整列・時間・カラーのタブ、カーブグラフ、カラーホイール、言語設定。Window > LUMA Toolkit.jsx から開きます。"
-      }
+      },
+      "minManagerVersion": "0.2.0"
     },
     {
       "id": "luma-particles",
@@ -209,7 +212,7 @@
       "version": "0.1.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-particles-v0.1.0/LumaParticles-mac-0.1.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.0.zip",
           "sha256": "ea6f0ebc939642c30ae7808e7b31df3e5f2ea59977b6348640a8c100a0676216",
           "size": 750573,
           "components": [
@@ -230,7 +233,7 @@
           "root": "LumaParticles-mac-0.1.0"
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-particles-v0.1.0/LumaParticles-win-0.1.0.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.0.zip",
           "sha256": "e831ab5869b7a1e603387b0dd1c9d068088e06269135822c5d1bb628225244db",
           "size": 799336,
           "components": [
@@ -250,7 +253,8 @@
           "version": "0.1.0",
           "root": "LumaParticles-win-0.1.0"
         }
-      }
+      },
+      "minManagerVersion": "0.2.0"
     },
     {
       "id": "luma-cel-smear",
@@ -263,7 +267,7 @@
       "version": "0.3.6",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-cel-smear-v0.3.6/LUMACelSmear-mac-0.3.6.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-mac-0.3.6.zip",
           "sha256": "b1b478d51759efd6066dab4242d02a074500a300962eded05d4b8d68da9ac6fe",
           "size": 82046,
           "components": [
@@ -276,7 +280,7 @@
           "root": "LUMACelSmear-mac-0.3.6"
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/luma-cel-smear-v0.3.6/LUMACelSmear-win-0.3.6.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-win-0.3.6.zip",
           "sha256": "e01e6a391a9a4a2ef68e2ec2c8299e37933fc228424f56595176d1704c75ee15",
           "size": 128103,
           "components": [
@@ -288,10 +292,11 @@
           "version": "0.3.6",
           "root": "LUMACelSmear-win-0.3.6"
         }
-      }
+      },
+      "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 21,
+  "serial": 22,
   "apps": [
     {
       "id": "render-manager",
@@ -302,10 +307,10 @@
         "ja": "Blender・Unreal Engine 5 のレンダーキュー管理アプリ（単体アプリ）。"
       },
       "version": "1.6.1",
-      "minManagerVersion": "0.1.2",
+      "minManagerVersion": "0.2.0",
       "platforms": {
         "mac": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/render-manager-v1.6.1/RenderManager-mac-1.6.1.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/render-manager/RenderManager-mac-1.6.1.zip",
           "sha256": "0351b6834ac4960c673144cc14e2b44779765326a1fc5c148547e7ebe1581dc9",
           "size": 230417002,
           "version": "1.6.1",
@@ -322,7 +327,7 @@
           ]
         },
         "win": {
-          "url": "https://github.com/1999son-wq/luma-releases/releases/download/render-manager-v1.6.1/RenderManager-win-1.6.1.zip",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/render-manager/RenderManager-win-1.6.1.zip",
           "sha256": "8e408b67ef8469eade0866f4623b343ea0c320601cd9b7dd802b45925f96e7fa",
           "size": 158256631,
           "version": "1.6.1",

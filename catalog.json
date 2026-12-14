@@ -167,13 +167,21 @@
               "root": "LUMAToolkit-mac-0.3.0",
               "components": [
                 {
-                  "type": "cep-extension",
-                  "source": "studio.luma.toolkit",
-                  "signed": true,
-                  "cepVersions": [
-                    11,
-                    12
-                  ]
+                  "type": "scriptui-panel",
+                  "source": "LUMA Toolkit.jsx"
+                },
+                {
+                  "type": "scriptui-panel",
+                  "source": "MyKit_lib.jsxinc"
+                },
+                {
+                  "type": "scriptui-panel",
+                  "source": "MyKit_aftereffects.jsxinc"
+                },
+                {
+                  "type": "user-files",
+                  "source": "clipkit",
+                  "dest": "MyKit/bin/clipkit"
                 }
               ]
             }
@@ -205,13 +213,21 @@
               "root": "LUMAToolkit-win-0.3.0",
               "components": [
                 {
-                  "type": "cep-extension",
-                  "source": "studio.luma.toolkit",
-                  "signed": true,
-                  "cepVersions": [
-                    11,
-                    12
-                  ]
+                  "type": "scriptui-panel",
+                  "source": "LUMA Toolkit.jsx"
+                },
+                {
+                  "type": "scriptui-panel",
+                  "source": "MyKit_lib.jsxinc"
+                },
+                {
+                  "type": "scriptui-panel",
+                  "source": "MyKit_aftereffects.jsxinc"
+                },
+                {
+                  "type": "user-files",
+                  "source": "clipkit.exe",
+                  "dest": "MyKit/bin/clipkit.exe"
                 }
               ]
             }
@@ -320,7 +336,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 25,
+  "serial": 26,
   "apps": [
     {
       "id": "render-manager",

@@ -32,19 +32,19 @@
         "en": "Color grading plug-in with a stackable editor panel: film looks, glow, VHS and 40+ effects.",
         "ja": "フィルムルック、グロー、VHS など 44 種類のエフェクトを重ねて使えるカラーグレーディングプラグインとエディターパネル。"
       },
-      "version": "1.0.14",
+      "version": "1.0.15",
       "releaseNotes": {
-        "ko": "버튼을 눌러도 파란색·흰색 테두리가 생기지 않습니다. 일부 합성에서 나던 \"unsupported frame size\" 오류와 Edge Softness 반경 문제를 고쳤습니다.",
-        "en": "No more blue/white focus box when clicking buttons. Fixed the \"unsupported frame size\" error in some compositions and the Edge Softness radius.",
-        "ja": "ボタンを押しても青・白の枠が出なくなりました。一部のコンポジションで出ていた \"unsupported frame size\" エラーと Edge Softness の半径を修正しました。"
+        "ko": "에디터 패널에 서명을 넣어, 디버그 모드(PlayerDebugMode) 없이 열립니다.",
+        "en": "The editor panel is now signed and opens without PlayerDebugMode.",
+        "ja": "エディターパネルが署名され、PlayerDebugMode なしで開きます。"
       },
       "platforms": {
         "mac": {
-          "version": "1.0.14",
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.14.zip",
-          "sha256": "71b958b9f9d52d8891397b2fd8edeb11b7e309af4a1161e6714b18946e0a9fd5",
-          "size": 372330,
-          "root": "LUMAColor-AE2024-mac-1.0.14",
+          "version": "1.0.15",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.15.zip",
+          "sha256": "f04759ea1c658fdc5541c1d5b286fca43d601e945e51858110199599bf197141",
+          "size": 364408,
+          "root": "LUMAColor-AE2024-mac-1.0.15",
           "components": [
             {
               "type": "ae-plugin",
@@ -53,30 +53,7 @@
             {
               "type": "cep-extension",
               "source": "LUMAColorPanel",
-              "cepVersions": [
-                11,
-                12
-              ],
-              "versionProbe": {
-                "file": "CSXS/manifest.xml",
-                "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
-              }
-            }
-          ]
-        },
-        "win": {
-          "version": "1.0.14",
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.14.zip",
-          "sha256": "362158697e1445c17f10a436049bd591165b4e0d743f537e24843fe0b4cd606e",
-          "size": 646274,
-          "components": [
-            {
-              "type": "ae-plugin",
-              "source": "LUMAColor.aex"
-            },
-            {
-              "type": "cep-extension",
-              "source": "LUMAColorPanel",
+              "signed": true,
               "cepVersions": [
                 11,
                 12
@@ -87,10 +64,89 @@
               }
             }
           ],
-          "root": "LUMAColor-Windows-x64-1.0.14"
+          "previous": [
+            {
+              "version": "1.0.14",
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.14.zip",
+              "sha256": "71b958b9f9d52d8891397b2fd8edeb11b7e309af4a1161e6714b18946e0a9fd5",
+              "size": 372330,
+              "root": "LUMAColor-AE2024-mac-1.0.14",
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMA Color.plugin"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "LUMAColorPanel",
+                  "cepVersions": [
+                    11,
+                    12
+                  ],
+                  "versionProbe": {
+                    "file": "CSXS/manifest.xml",
+                    "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "win": {
+          "version": "1.0.15",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.15.zip",
+          "sha256": "066f5529ba69c2d5335b59b64e9d6889ea089c048ac7d3f6c287d2a10f8dce61",
+          "size": 640338,
+          "components": [
+            {
+              "type": "ae-plugin",
+              "source": "LUMAColor.aex"
+            },
+            {
+              "type": "cep-extension",
+              "source": "LUMAColorPanel",
+              "signed": true,
+              "cepVersions": [
+                11,
+                12
+              ],
+              "versionProbe": {
+                "file": "CSXS/manifest.xml",
+                "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+              }
+            }
+          ],
+          "root": "LUMAColor-Windows-x64-1.0.15",
+          "previous": [
+            {
+              "version": "1.0.14",
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.14.zip",
+              "sha256": "362158697e1445c17f10a436049bd591165b4e0d743f537e24843fe0b4cd606e",
+              "size": 646274,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMAColor.aex"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "LUMAColorPanel",
+                  "cepVersions": [
+                    11,
+                    12
+                  ],
+                  "versionProbe": {
+                    "file": "CSXS/manifest.xml",
+                    "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+                  }
+                }
+              ],
+              "root": "LUMAColor-Windows-x64-1.0.14"
+            }
+          ]
         }
       },
-      "minManagerVersion": "0.2.0"
+      "minManagerVersion": "0.2.2"
     },
     {
       "id": "luma-text-fill",
@@ -336,7 +392,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 26,
+  "serial": 27,
   "apps": [
     {
       "id": "render-manager",

@@ -305,12 +305,12 @@
         "en": "GPU particle plug-in and panel driven by light (luma). Preview release.",
         "ja": "光（ルマ）に反応して動く GPU パーティクルプラグインとパネル。プレビュー版です。"
       },
-      "version": "0.1.0",
+      "version": "0.1.1",
       "platforms": {
         "mac": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.0.zip",
-          "sha256": "ea6f0ebc939642c30ae7808e7b31df3e5f2ea59977b6348640a8c100a0676216",
-          "size": 750573,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.1.zip",
+          "sha256": "fa19fce5b553be15296dc9f32fba7e67a9c5d9b01d0224f9f678618794a91d79",
+          "size": 747787,
           "components": [
             {
               "type": "ae-plugin",
@@ -319,19 +319,43 @@
             {
               "type": "cep-extension",
               "source": "com.luma.particles.panel",
+              "signed": true,
               "cepVersions": [
                 11,
                 12
               ]
             }
           ],
-          "version": "0.1.0",
-          "root": "LumaParticles-mac-0.1.0"
+          "version": "0.1.1",
+          "root": "LumaParticles-mac-0.1.1",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.0.zip",
+              "sha256": "ea6f0ebc939642c30ae7808e7b31df3e5f2ea59977b6348640a8c100a0676216",
+              "size": 750573,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LumaParticles.plugin"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "com.luma.particles.panel",
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "version": "0.1.0",
+              "root": "LumaParticles-mac-0.1.0"
+            }
+          ]
         },
         "win": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.0.zip",
-          "sha256": "e831ab5869b7a1e603387b0dd1c9d068088e06269135822c5d1bb628225244db",
-          "size": 799336,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.1.zip",
+          "sha256": "8411effc467c5c53840690c0dca0391b0104d26be1b81d4bc2cbc4a528ffc72c",
+          "size": 800399,
           "components": [
             {
               "type": "ae-plugin",
@@ -340,17 +364,46 @@
             {
               "type": "cep-extension",
               "source": "com.luma.particles.panel",
+              "signed": true,
               "cepVersions": [
                 11,
                 12
               ]
             }
           ],
-          "version": "0.1.0",
-          "root": "LumaParticles-win-0.1.0"
+          "version": "0.1.1",
+          "root": "LumaParticles-win-0.1.1",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.0.zip",
+              "sha256": "e831ab5869b7a1e603387b0dd1c9d068088e06269135822c5d1bb628225244db",
+              "size": 799336,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LumaParticles.aex"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "com.luma.particles.panel",
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "version": "0.1.0",
+              "root": "LumaParticles-win-0.1.0"
+            }
+          ]
         }
       },
-      "minManagerVersion": "0.2.0"
+      "minManagerVersion": "0.2.2",
+      "releaseNotes": {
+        "ko": "패널에 서명을 넣어, 디버그 모드(PlayerDebugMode) 없이 열립니다.",
+        "en": "The panel is now signed and opens without PlayerDebugMode.",
+        "ja": "パネルが署名され、PlayerDebugMode なしで開きます。"
+      }
     },
     {
       "id": "luma-cel-smear",
@@ -392,7 +445,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 27,
+  "serial": 28,
   "apps": [
     {
       "id": "render-manager",

@@ -156,36 +156,69 @@
         "en": "Fill and stroke-stack plug-in for text and shape layers.",
         "ja": "テキスト・シェイプレイヤーの塗りとストロークスタックプラグイン。"
       },
-      "version": "1.8.0",
+      "version": "1.9.0",
       "platforms": {
         "mac": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-mac-1.8.0.zip",
-          "sha256": "0c54387e1363bd129212126f4e00dad49207fb85b4f7f95054ec99314b71de6a",
-          "size": 153016,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-mac-1.9.0.zip",
+          "sha256": "ff12f9a41a04fe12359a6718d447fb266a98c144972f8f1bd48e5780a79342b2",
+          "size": 175210,
           "components": [
             {
               "type": "ae-plugin",
               "source": "LUMA Text Fill.plugin"
             }
           ],
-          "version": "1.8.0",
-          "root": "LUMATextFill-mac-1.8.0"
+          "version": "1.9.0",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-mac-1.8.0.zip",
+              "sha256": "0c54387e1363bd129212126f4e00dad49207fb85b4f7f95054ec99314b71de6a",
+              "size": 153016,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMA Text Fill.plugin"
+                }
+              ],
+              "version": "1.8.0",
+              "root": "LUMATextFill-mac-1.8.0"
+            }
+          ]
         },
         "win": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-win-1.8.0.zip",
-          "sha256": "2a83e4c79f69adba1247e28f2033c9ac70aeddbecf983a3417472036c7ca04a3",
-          "size": 394084,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-win-1.9.0.zip",
+          "sha256": "ed858ab8279d75bf6051cf9644036966f430535273c74be4f124ad213f8bca06",
+          "size": 415081,
           "components": [
             {
               "type": "ae-plugin",
               "source": "LUMA Text Fill.aex"
             }
           ],
-          "version": "1.8.0",
-          "root": "LUMATextFill-win-1.8.0"
+          "version": "1.9.0",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-text-fill/LUMATextFill-win-1.8.0.zip",
+              "sha256": "2a83e4c79f69adba1247e28f2033c9ac70aeddbecf983a3417472036c7ca04a3",
+              "size": 394084,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMA Text Fill.aex"
+                }
+              ],
+              "version": "1.8.0",
+              "root": "LUMATextFill-win-1.8.0"
+            }
+          ]
         }
       },
-      "minManagerVersion": "0.2.0"
+      "minManagerVersion": "0.2.0",
+      "releaseNotes": {
+        "ko": "채우기 진행 애니메이션(Fill Progress)을 추가했습니다. 진행도, 방향 5가지, 순서(한 번에·글자 순서·무작위), 겹침, 경계 부드러움을 키프레임으로 움직일 수 있습니다. 기본값(100%)에서는 이전과 결과가 같습니다.",
+        "en": "Added Fill Progress: animate progress, five directions, order (all at once, per glyph, random), overlap and edge softness. At the default 100% the output is unchanged.",
+        "ja": "塗りの進行アニメーション (Fill Progress) を追加しました。進行度、5 つの方向、順序 (一括・文字順・ランダム)、重なり、境界のぼかしをキーフレームで動かせます。既定値 (100%) では以前と同じ結果になります。"
+      }
     },
     {
       "id": "mykit",
@@ -445,7 +478,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 28,
+  "serial": 29,
   "apps": [
     {
       "id": "render-manager",

@@ -478,7 +478,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 29,
+  "serial": 30,
   "apps": [
     {
       "id": "render-manager",

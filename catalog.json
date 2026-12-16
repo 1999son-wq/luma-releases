@@ -426,12 +426,12 @@
         "en": "GPU particle plug-in and panel driven by light (luma). Preview release.",
         "ja": "光（ルマ）に反応して動く GPU パーティクルプラグインとパネル。プレビュー版です。"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "platforms": {
         "mac": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.1.zip",
-          "sha256": "fa19fce5b553be15296dc9f32fba7e67a9c5d9b01d0224f9f678618794a91d79",
-          "size": 747787,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.2.zip",
+          "sha256": "80e12a52f4f5ed7470e1fa30e9a6aed009b6c431ddce041f685205dcde2b7702",
+          "size": 724669,
           "components": [
             {
               "type": "ae-plugin",
@@ -447,9 +447,31 @@
               ]
             }
           ],
-          "version": "0.1.1",
-          "root": "LumaParticles-mac-0.1.1",
+          "version": "0.1.2",
+          "root": "LumaParticles-mac-0.1.2",
           "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.1.zip",
+              "sha256": "fa19fce5b553be15296dc9f32fba7e67a9c5d9b01d0224f9f678618794a91d79",
+              "size": 747787,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LumaParticles.plugin"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "com.luma.particles.panel",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "version": "0.1.1",
+              "root": "LumaParticles-mac-0.1.1"
+            },
             {
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-mac-0.1.0.zip",
               "sha256": "ea6f0ebc939642c30ae7808e7b31df3e5f2ea59977b6348640a8c100a0676216",
@@ -474,9 +496,9 @@
           ]
         },
         "win": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.1.zip",
-          "sha256": "8411effc467c5c53840690c0dca0391b0104d26be1b81d4bc2cbc4a528ffc72c",
-          "size": 800399,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.2.zip",
+          "sha256": "4a82d5ecb7030dc6052589be6fc50fc64a0807814b14820d32baa936317f86b0",
+          "size": 811459,
           "components": [
             {
               "type": "ae-plugin",
@@ -492,9 +514,31 @@
               ]
             }
           ],
-          "version": "0.1.1",
-          "root": "LumaParticles-win-0.1.1",
+          "version": "0.1.2",
+          "root": "LumaParticles-win-0.1.2",
           "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.1.zip",
+              "sha256": "8411effc467c5c53840690c0dca0391b0104d26be1b81d4bc2cbc4a528ffc72c",
+              "size": 800399,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LumaParticles.aex"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "com.luma.particles.panel",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "version": "0.1.1",
+              "root": "LumaParticles-win-0.1.1"
+            },
             {
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-particles/LumaParticles-win-0.1.0.zip",
               "sha256": "e831ab5869b7a1e603387b0dd1c9d068088e06269135822c5d1bb628225244db",
@@ -521,9 +565,9 @@
       },
       "minManagerVersion": "0.2.2",
       "releaseNotes": {
-        "ko": "패널에 서명을 넣어, 디버그 모드(PlayerDebugMode) 없이 열립니다.",
-        "en": "The panel is now signed and opens without PlayerDebugMode.",
-        "ja": "パネルが署名され、PlayerDebugMode なしで開きます。"
+        "ko": "레이어를 거꾸로 재생(-100%)할 때 한 프레임 어긋나던 문제를 고쳤습니다. Windows GPU 셰이더를 다시 만들었고, 문제 해결용 진단 로그(기본 꺼짐)를 넣었습니다. 패널에 서명을 넣어 디버그 모드(PlayerDebugMode) 없이 열립니다.",
+        "en": "Fixed a one-frame offset on reversed (-100%) layers. Rebuilt the Windows GPU shaders and added an opt-in diagnostics log (off by default). The panel is signed and opens without PlayerDebugMode.",
+        "ja": "逆再生 (-100%) のレイヤーで 1 フレームずれる問題を修正しました。Windows の GPU シェーダーを作り直し、トラブルシューティング用の診断ログ (既定はオフ) を追加しました。パネルに署名が入り、PlayerDebugMode なしで開きます。"
       }
     },
     {
@@ -566,7 +610,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 32,
+  "serial": 33,
   "apps": [
     {
       "id": "render-manager",

@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.2.2",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.2.2",
+    "latestVersion": "0.2.3",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.2.3",
     "platforms": {
       "mac": {
-        "version": "0.2.2",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.2/LUMA-Manager-0.2.2-mac.zip",
-        "sha256": "5de913ec1013fa1a6bb5d8ed9ecc43444123249c5d3ec6375bdee8135b5ce98a",
-        "size": 217248348
+        "version": "0.2.3",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.3/LUMA-Manager-0.2.3-mac.zip",
+        "sha256": "c23da9ac2a4fd2e9480ed27efdb6417ec7f9b592211180fce9b4ae80f295c26c",
+        "size": 217196120
       },
       "win": {
-        "version": "0.2.2",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.2/LUMA-Manager-Setup-0.2.2.exe",
-        "sha256": "aae75a97d08fe1fc6bbf212caab4841825991592d54edf083dc48e20e47df90c",
-        "size": 121464371
+        "version": "0.2.3",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.3/LUMA-Manager-Setup-0.2.3.exe",
+        "sha256": "c10a539edf6bc46b1b2604cb28c32082c99ebf0808ded467a5b7198ca1e28edf",
+        "size": 121473921
       }
     },
     "releaseNotes": {
@@ -610,7 +610,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 33,
+  "serial": 34,
   "apps": [
     {
       "id": "render-manager",

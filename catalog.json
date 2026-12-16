@@ -228,14 +228,14 @@
         "en": "After Effects work panel: create layers, easing and curve graph, layout, timing, colour palette, clipboard paste.",
         "ja": "After Effects 作業パネル：レイヤー作成、イージングとカーブグラフ、整列、タイミング、カラーパレット、クリップボード貼り付け。"
       },
-      "version": "0.4.0",
+      "version": "0.4.1",
       "platforms": {
         "mac": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-mac-0.4.0.zip",
-          "sha256": "3468c2378215bb843285d75c2888b86ee3e8adceae1a3b4b9d5b2fe360a3f5bf",
-          "size": 269185,
-          "version": "0.4.0",
-          "root": "LUMAToolkit-0.4.0",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-mac-0.4.1.zip",
+          "sha256": "df5d5ce9ae80755b6f0a39fc22f532b7b9afd2599f5444a48267a21e2ced2188",
+          "size": 261466,
+          "version": "0.4.1",
+          "root": "LUMAToolkit-0.4.1",
           "components": [
             {
               "type": "cep-extension",
@@ -248,6 +248,24 @@
             }
           ],
           "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-mac-0.4.0.zip",
+              "sha256": "3468c2378215bb843285d75c2888b86ee3e8adceae1a3b4b9d5b2fe360a3f5bf",
+              "size": 269185,
+              "version": "0.4.0",
+              "root": "LUMAToolkit-0.4.0",
+              "components": [
+                {
+                  "type": "cep-extension",
+                  "source": "studio.luma.toolkit",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ]
+            },
             {
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-mac-0.3.0.zip",
               "sha256": "482a8e95700a3344409a33625f85cb40928efcc6f02bf579e32b06e71aeea905",
@@ -277,11 +295,11 @@
           ]
         },
         "win": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-win-0.4.0.zip",
-          "sha256": "08852b4ca4da0ff7306793284cdaf1635620fb29ed9331827998e69b79191604",
-          "size": 66485510,
-          "version": "0.4.0",
-          "root": "LUMAToolkit-0.4.0",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-win-0.4.1.zip",
+          "sha256": "59d5bc4afe21401cc99c4430f601903fbf40ef366f370ab7a2fcee6e6328ba5e",
+          "size": 66497627,
+          "version": "0.4.1",
+          "root": "LUMAToolkit-0.4.1",
           "components": [
             {
               "type": "cep-extension",
@@ -294,6 +312,24 @@
             }
           ],
           "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-CEP-win-0.4.0.zip",
+              "sha256": "08852b4ca4da0ff7306793284cdaf1635620fb29ed9331827998e69b79191604",
+              "size": 66485510,
+              "version": "0.4.0",
+              "root": "LUMAToolkit-0.4.0",
+              "components": [
+                {
+                  "type": "cep-extension",
+                  "source": "studio.luma.toolkit",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ]
+                }
+              ]
+            },
             {
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/mykit/LUMAToolkit-win-0.3.0.zip",
               "sha256": "c117fa567cb9edc70ce2583e35d9422a91714e17334ae7c5f03c3b203379d69c",
@@ -324,9 +360,9 @@
         }
       },
       "releaseNotes": {
-        "ko": "LUMA Toolkit이 새 패널로 바뀌었습니다. 크기를 바꾸거나 타임라인 옆에 붙여 쓸 수 있고, 레이아웃 탭에 Resizer가 들어갔으며 그래프가 좋아졌습니다. 서명된 패널이라 디버그 모드가 필요 없습니다.",
-        "en": "LUMA Toolkit is a new panel: resize it or dock it beside the timeline, Resizer in the Layout tab, and an improved graph. It is signed, so PlayerDebugMode is not needed.",
-        "ja": "LUMA Toolkit が新しいパネルになりました。サイズ変更やタイムライン横へのドッキングができ、レイアウトタブに Resizer が入り、グラフが改善されました。署名済みなので PlayerDebugMode は不要です。"
+        "ko": "Resizer 1.7.0: 임의 배율·픽셀 목표 및 비율 리프레임, Fit/Fill, 앵커·오프셋·안전 가이드를 Toolkit 패널에서 사용합니다.",
+        "en": "Resizer 1.7.0 in Toolkit: arbitrary scale and pixel targets, aspect-ratio reframing, Fit/Fill, anchors, offsets and safe guides.",
+        "ja": "Toolkit に Resizer 1.7.0 を追加。任意倍率・ピクセル目標、縦横比リフレーム、Fit/Fill、アンカー・オフセット・安全ガイドに対応。"
       },
       "minManagerVersion": "0.2.2"
     },
@@ -478,7 +514,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 30,
+  "serial": 31,
   "apps": [
     {
       "id": "render-manager",

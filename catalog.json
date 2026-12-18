@@ -1,26 +1,33 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.2.3",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.2.3",
+    "latestVersion": "0.3.0",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.3.0",
     "platforms": {
       "mac": {
-        "version": "0.2.3",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.3/LUMA-Manager-0.2.3-mac.zip",
-        "sha256": "c23da9ac2a4fd2e9480ed27efdb6417ec7f9b592211180fce9b4ae80f295c26c",
-        "size": 217196120
+        "version": "0.3.0",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.0/LUMA-Manager-0.3.0-mac.zip",
+        "sha256": "782abc4a8d006f2156f2caff5a8eaf5fd0b8f2b1d0e97b750862bd730092be91",
+        "size": 217198852
       },
       "win": {
-        "version": "0.2.3",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.2.3/LUMA-Manager-Setup-0.2.3.exe",
-        "sha256": "c10a539edf6bc46b1b2604cb28c32082c99ebf0808ded467a5b7198ca1e28edf",
-        "size": 121473921
+        "version": "0.3.0",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.0/LUMA-Manager-Setup-0.3.0.exe",
+        "sha256": "91718cf7bd871071a1df78a0c659ad5c79318eae5d3691fbf24bb0bd1711e66c",
+        "size": 121476460
       }
     },
     "releaseNotes": {
-      "ko": "서명된 CEP 패널은 디버그 모드(PlayerDebugMode) 동의 없이 설치합니다. 서명 없는 패널이 남지 않으면 디버그 모드를 다시 끕니다.",
-      "en": "Signed CEP panels install without asking to enable PlayerDebugMode, and it is turned off again once no unsigned panel is left.",
-      "ja": "署名済みの CEP パネルは PlayerDebugMode の確認なしでインストールされます。未署名パネルがなくなると再びオフにします。"
+      "ko": "플러그인 카드와 \"다른 버전\" 창에서 버전마다 변경 내역을 볼 수 있습니다. 설치한 버전 이후에 바뀐 내용만 모아 볼 수 있고, LUMA Manager 업데이트 안내에도 변경 내역이 함께 나옵니다. 내역이 없는 버전은 \"변경 내역이 없습니다\"로 표시합니다.",
+      "en": "Each version now shows its own changes, on the plug-in card and in the \"Other versions\" window. You can list only what changed since your installed version, and the LUMA Manager update notice shows its changes too. Versions without notes say so.",
+      "ja": "プラグインカードと「他のバージョン」ウィンドウで、バージョンごとの変更内容を確認できます。インストール済みバージョン以降の変更だけをまとめて表示でき、LUMA Manager のアップデート案内にも変更内容が表示されます。変更内容のないバージョンはその旨を表示します。"
+    },
+    "changelog": {
+      "0.3.0": {
+        "ko": "플러그인 카드와 \"다른 버전\" 창에서 버전마다 변경 내역을 볼 수 있습니다. 설치한 버전 이후에 바뀐 내용만 모아 볼 수 있고, LUMA Manager 업데이트 안내에도 변경 내역이 함께 나옵니다. 내역이 없는 버전은 \"변경 내역이 없습니다\"로 표시합니다.",
+        "en": "Each version now shows its own changes, on the plug-in card and in the \"Other versions\" window. You can list only what changed since your installed version, and the LUMA Manager update notice shows its changes too. Versions without notes say so.",
+        "ja": "プラグインカードと「他のバージョン」ウィンドウで、バージョンごとの変更内容を確認できます。インストール済みバージョン以降の変更だけをまとめて表示でき、LUMA Manager のアップデート案内にも変更内容が表示されます。変更内容のないバージョンはその旨を表示します。"
+      }
     }
   },
   "plugins": [
@@ -610,7 +617,7 @@
       "minManagerVersion": "0.2.0"
     }
   ],
-  "serial": 34,
+  "serial": 35,
   "apps": [
     {
       "id": "render-manager",

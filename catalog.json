@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "manager": {
-    "latestVersion": "0.3.0",
-    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.3.0",
+    "latestVersion": "0.3.1",
+    "downloadUrl": "https://github.com/1999son-wq/luma-releases/releases/tag/manager-v0.3.1",
     "platforms": {
       "mac": {
-        "version": "0.3.0",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.0/LUMA-Manager-0.3.0-mac.zip",
-        "sha256": "782abc4a8d006f2156f2caff5a8eaf5fd0b8f2b1d0e97b750862bd730092be91",
-        "size": 217198852
+        "version": "0.3.1",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.1/LUMA-Manager-0.3.1-mac.zip",
+        "sha256": "7c9a70c1ba4f3f35558ce2be5883c010b09d35bdbf678da1b7ba0ba8533bc9b6",
+        "size": 217206286
       },
       "win": {
-        "version": "0.3.0",
-        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.0/LUMA-Manager-Setup-0.3.0.exe",
-        "sha256": "91718cf7bd871071a1df78a0c659ad5c79318eae5d3691fbf24bb0bd1711e66c",
-        "size": 121476460
+        "version": "0.3.1",
+        "url": "https://github.com/1999son-wq/luma-releases/releases/download/manager-v0.3.1/LUMA-Manager-Setup-0.3.1.exe",
+        "sha256": "f0c8b17947e95e4103077735ece609cc624e707fc232d62268faa8488492efaf",
+        "size": 121482870
       }
     },
     "releaseNotes": {
-      "ko": "플러그인 카드와 \"다른 버전\" 창에서 버전마다 변경 내역을 볼 수 있습니다. 설치한 버전 이후에 바뀐 내용만 모아 볼 수 있고, LUMA Manager 업데이트 안내에도 변경 내역이 함께 나옵니다. 내역이 없는 버전은 \"변경 내역이 없습니다\"로 표시합니다.",
-      "en": "Each version now shows its own changes, on the plug-in card and in the \"Other versions\" window. You can list only what changed since your installed version, and the LUMA Manager update notice shows its changes too. Versions without notes say so.",
-      "ja": "プラグインカードと「他のバージョン」ウィンドウで、バージョンごとの変更内容を確認できます。インストール済みバージョン以降の変更だけをまとめて表示でき、LUMA Manager のアップデート案内にも変更内容が表示されます。変更内容のないバージョンはその旨を表示します。"
+      "ko": "화면 전환·창·알림·목록 애니메이션을 더 부드럽고 자연스럽게 다듬었습니다. 글자 크기·자간과 여백을 한 기준으로 정리하고, 스크롤바를 어두운 색으로 바꿨습니다. 시스템에서 동작 줄이기를 켜면 움직임 없이 표시됩니다.",
+      "en": "Smoother, more natural motion for screen changes, dialogs, notifications and lists. Type sizes, letter spacing and margins follow one standard, and scrollbars are dark. With Reduce Motion turned on in the system, changes appear without movement.",
+      "ja": "画面切り替え・ダイアログ・通知・リストのアニメーションをより滑らかで自然にしました。文字サイズ・字間・余白を一つの基準にそろえ、スクロールバーを暗い色にしました。システムで視差効果を減らす設定をオンにすると、動きなしで表示されます。"
     },
     "changelog": {
-      "0.3.0": {
-        "ko": "플러그인 카드와 \"다른 버전\" 창에서 버전마다 변경 내역을 볼 수 있습니다. 설치한 버전 이후에 바뀐 내용만 모아 볼 수 있고, LUMA Manager 업데이트 안내에도 변경 내역이 함께 나옵니다. 내역이 없는 버전은 \"변경 내역이 없습니다\"로 표시합니다.",
-        "en": "Each version now shows its own changes, on the plug-in card and in the \"Other versions\" window. You can list only what changed since your installed version, and the LUMA Manager update notice shows its changes too. Versions without notes say so.",
-        "ja": "プラグインカードと「他のバージョン」ウィンドウで、バージョンごとの変更内容を確認できます。インストール済みバージョン以降の変更だけをまとめて表示でき、LUMA Manager のアップデート案内にも変更内容が表示されます。変更内容のないバージョンはその旨を表示します。"
+      "0.3.1": {
+        "ko": "화면 전환·창·알림·목록 애니메이션을 더 부드럽고 자연스럽게 다듬었습니다. 글자 크기·자간과 여백을 한 기준으로 정리하고, 스크롤바를 어두운 색으로 바꿨습니다. 시스템에서 동작 줄이기를 켜면 움직임 없이 표시됩니다.",
+        "en": "Smoother, more natural motion for screen changes, dialogs, notifications and lists. Type sizes, letter spacing and margins follow one standard, and scrollbars are dark. With Reduce Motion turned on in the system, changes appear without movement.",
+        "ja": "画面切り替え・ダイアログ・通知・リストのアニメーションをより滑らかで自然にしました。文字サイズ・字間・余白を一つの基準にそろえ、スクロールバーを暗い色にしました。システムで視差効果を減らす設定をオンにすると、動きなしで表示されます。"
       }
     }
   },
@@ -717,7 +717,7 @@
       }
     }
   ],
-  "serial": 37,
+  "serial": 38,
   "apps": [
     {
       "id": "render-manager",

@@ -643,39 +643,81 @@
         "en": "Cel-animation style smear (motion blur) that reads layer motion automatically and never mixes colours.",
         "ja": "レイヤーの動きを自動で読み取り、色を混ぜないセルアニメ風スミア（モーションブラー）を描くエフェクト。"
       },
-      "version": "0.3.6",
+      "version": "0.4.0",
       "platforms": {
         "mac": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-mac-0.3.6.zip",
-          "sha256": "b1b478d51759efd6066dab4242d02a074500a300962eded05d4b8d68da9ac6fe",
-          "size": 82046,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-mac-0.4.0.zip",
+          "sha256": "2d31d903464b33c42e251117841c48c932f1812f0eb1c993de314187876fc360",
+          "size": 94538,
           "components": [
             {
               "type": "ae-plugin",
               "source": "LUMA Cel Smear.plugin"
             }
           ],
-          "version": "0.3.6",
-          "root": "LUMACelSmear-mac-0.3.6"
+          "version": "0.4.0",
+          "root": "LUMACelSmear-mac-0.4.0",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-mac-0.3.6.zip",
+              "sha256": "b1b478d51759efd6066dab4242d02a074500a300962eded05d4b8d68da9ac6fe",
+              "size": 82046,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMA Cel Smear.plugin"
+                }
+              ],
+              "version": "0.3.6",
+              "root": "LUMACelSmear-mac-0.3.6"
+            }
+          ]
         },
         "win": {
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-win-0.3.6.zip",
-          "sha256": "e01e6a391a9a4a2ef68e2ec2c8299e37933fc228424f56595176d1704c75ee15",
-          "size": 128103,
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-win-0.4.0.zip",
+          "sha256": "f25b64ab4835dc0230b75b4d12d3082e5474a4592db263f10115da9f9c51cc22",
+          "size": 134273,
           "components": [
             {
               "type": "ae-plugin",
               "source": "LUMACelSmear.aex"
             }
           ],
-          "version": "0.3.6",
-          "root": "LUMACelSmear-win-0.3.6"
+          "version": "0.4.0",
+          "root": "LUMACelSmear-win-0.4.0",
+          "previous": [
+            {
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-cel-smear/LUMACelSmear-win-0.3.6.zip",
+              "sha256": "e01e6a391a9a4a2ef68e2ec2c8299e37933fc228424f56595176d1704c75ee15",
+              "size": 128103,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMACelSmear.aex"
+                }
+              ],
+              "version": "0.3.6",
+              "root": "LUMACelSmear-win-0.3.6"
+            }
+          ]
         }
       },
-      "minManagerVersion": "0.2.0"
+      "minManagerVersion": "0.2.0",
+      "changelog": {
+        "0.4.0": {
+          "ko": "잔상(Multiples) 모드를 추가했습니다. 현재 프레임 이미지를 과거 변환 위치에 복사하며 소스의 과거 프레임은 가져오지 않습니다. Smear / Multiples / Smear + Multiples, 잔상 수 2~8(기본 3), 불투명도 감쇠(기본 60%), Uniform / Accelerated 간격을 선택할 수 있습니다. Advanced 뒤의 새 Multiples 그룹에서 설정하며 기본 Smear와 기존 파라미터 index·디스크 ID를 유지합니다. 새 모드 프로젝트는 구버전에서 다르게 보일 수 있습니다.",
+          "en": "Added Multiples: copies of the current frame image at past transform positions, without retrieving earlier source frames. Choose Smear, Multiples or Smear + Multiples, 2–8 copies (default 3), opacity falloff (default 60%) and Uniform or Accelerated spacing in the new Multiples group after Advanced. Smear remains the default, with existing parameter indices and disk IDs preserved. Projects using the new modes may look different in older versions.",
+          "ja": "残像（Multiples）モードを追加しました。現在のフレーム画像を過去の変換位置に複製し、ソースの過去フレームは取得しません。Advanced の後の新しい Multiples グループで、Smear / Multiples / Smear + Multiples、残像数 2～8（既定 3）、不透明度減衰（既定 60%）、Uniform / Accelerated 間隔を選択できます。既定の Smear と既存のパラメータ index・ディスク ID を維持します。新しいモードのプロジェクトは旧版で表示が変わる場合があります。"
+        }
+      },
+      "releaseNotes": {
+        "ko": "잔상(Multiples) 모드를 추가했습니다. 현재 프레임 이미지를 과거 변환 위치에 복사하며 소스의 과거 프레임은 가져오지 않습니다. Smear / Multiples / Smear + Multiples, 잔상 수 2~8(기본 3), 불투명도 감쇠(기본 60%), Uniform / Accelerated 간격을 선택할 수 있습니다. Advanced 뒤의 새 Multiples 그룹에서 설정하며 기본 Smear와 기존 파라미터 index·디스크 ID를 유지합니다. 새 모드 프로젝트는 구버전에서 다르게 보일 수 있습니다.",
+        "en": "Added Multiples: copies of the current frame image at past transform positions, without retrieving earlier source frames. Choose Smear, Multiples or Smear + Multiples, 2–8 copies (default 3), opacity falloff (default 60%) and Uniform or Accelerated spacing in the new Multiples group after Advanced. Smear remains the default, with existing parameter indices and disk IDs preserved. Projects using the new modes may look different in older versions.",
+        "ja": "残像（Multiples）モードを追加しました。現在のフレーム画像を過去の変換位置に複製し、ソースの過去フレームは取得しません。Advanced の後の新しい Multiples グループで、Smear / Multiples / Smear + Multiples、残像数 2～8（既定 3）、不透明度減衰（既定 60%）、Uniform / Accelerated 間隔を選択できます。既定の Smear と既存のパラメータ index・ディスク ID を維持します。新しいモードのプロジェクトは旧版で表示が変わる場合があります。"
+      }
     }
   ],
-  "serial": 36,
+  "serial": 37,
   "apps": [
     {
       "id": "render-manager",

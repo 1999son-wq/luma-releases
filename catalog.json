@@ -39,19 +39,19 @@
         "en": "Color grading plug-in with a stackable editor panel: film looks, glow, VHS and 40+ effects.",
         "ja": "フィルムルック、グロー、VHS など 44 種類のエフェクトを重ねて使えるカラーグレーディングプラグインとエディターパネル。"
       },
-      "version": "1.0.16",
+      "version": "1.0.17",
       "releaseNotes": {
-        "ko": "GPU 오류가 반복되면 GPU를 다시 연결하고, 그래도 안 되면 잠시 CPU로 렌더합니다. Apply가 중간에 실패하면 이전 값과 키프레임으로 되돌립니다. 잘못된 프리셋은 고쳐서 불러오고 건너뛴 항목을 알려 줍니다. Film Negative의 채도를 0 아래로 내리면 AE에서도 에디터 프리뷰처럼 채도가 낮아집니다(이전에는 AE에서 무시됨).",
-        "en": "After repeated GPU errors LUMA Color reconnects the GPU and, if that fails, renders on the CPU for a while. A failed Apply restores the previous values and keyframes. Invalid presets are repaired on load and skipped items are reported. Film Negative Saturation below 0 now desaturates in After Effects as it does in the editor preview (it was ignored before).",
-        "ja": "GPU エラーが続くと GPU に再接続し、それでも失敗する場合はしばらく CPU でレンダリングします。Apply が途中で失敗すると元の値とキーフレームに戻します。不正なプリセットは修正して読み込み、スキップした項目を知らせます。Film Negative の彩度を 0 未満にすると、エディターのプレビューと同じく After Effects でも彩度が下がります（以前は無視されていました）。"
+        "ko": "Windows에서 최종 렌더가 멈추거나 프리뷰가 검게 변하는 문제를 줄이도록 GPU 사용 방식을 바꿨습니다. GPU는 한 번에 한 프레임만 쓰고, 그래픽 메모리에 들어가지 않는 프레임은 CPU로 렌더하며, GPU 계산이 실패한 프레임은 CPU로 다시 그립니다. 렌더가 빨라졌습니다(결과는 그대로): AE 픽셀을 GPU와 바로 주고받고, 버퍼를 다음 프레임에 다시 쓰며, CPU 렌더는 여러 코어를 씁니다. Windows에서는 GPU 상태를 임시 폴더의 LUMAColor-gpu.log에 남깁니다.",
+        "en": "Changes how the GPU is used on Windows to reduce final renders that stall and previews that turn black. One frame uses the GPU at a time, a frame that does not fit the video memory renders on the CPU, and a frame whose GPU work fails is rendered again on the CPU. Rendering is faster with the same result: After Effects pixels go straight to and from the GPU, buffers are reused for the next frame, and the CPU renderer uses several cores. On Windows the GPU state is written to LUMAColor-gpu.log in the temp folder.",
+        "ja": "Windows で最終レンダリングが止まる、プレビューが黒くなる問題を減らすため、GPU の使い方を変更しました。GPU を使うのは一度に 1 フレームだけで、ビデオメモリに収まらないフレームは CPU でレンダリングし、GPU の計算に失敗したフレームは CPU で描き直します。レンダリングが速くなりました（結果は同じ）：After Effects のピクセルを GPU と直接やり取りし、バッファーを次のフレームで再利用し、CPU レンダリングは複数のコアを使います。Windows では GPU の状態を一時フォルダーの LUMAColor-gpu.log に記録します。"
       },
       "platforms": {
         "mac": {
-          "version": "1.0.16",
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.16.zip",
-          "sha256": "051b29de476d1896f99c023912577cc9ae967ff272bd7cf0e02170575f7473fe",
-          "size": 373559,
-          "root": "LUMAColor-AE2024-mac-1.0.16",
+          "version": "1.0.17",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.17.zip",
+          "sha256": "5ffcaf6513c19673fee4ad4cb3159005ec3a4dcb98131cc7678ea690f70cd42e",
+          "size": 401621,
+          "root": "LUMAColor-AE2024-mac-1.0.17",
           "components": [
             {
               "type": "ae-plugin",
@@ -72,6 +72,32 @@
             }
           ],
           "previous": [
+            {
+              "version": "1.0.16",
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.16.zip",
+              "sha256": "051b29de476d1896f99c023912577cc9ae967ff272bd7cf0e02170575f7473fe",
+              "size": 373559,
+              "root": "LUMAColor-AE2024-mac-1.0.16",
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMA Color.plugin"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "LUMAColorPanel",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ],
+                  "versionProbe": {
+                    "file": "CSXS/manifest.xml",
+                    "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+                  }
+                }
+              ]
+            },
             {
               "version": "1.0.15",
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-AE2024-mac-1.0.15.zip",
@@ -126,10 +152,10 @@
           ]
         },
         "win": {
-          "version": "1.0.16",
-          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.16.zip",
-          "sha256": "a7f41cf8ed241858af5650d4bae2c18ea2c54d51785bef169369ab9193af8536",
-          "size": 646591,
+          "version": "1.0.17",
+          "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.17.zip",
+          "sha256": "dca21f7448574ef6835f9941b11e6ef01a1dc72a7f8fe3e6d5d951d629234f3a",
+          "size": 663981,
           "components": [
             {
               "type": "ae-plugin",
@@ -149,8 +175,34 @@
               }
             }
           ],
-          "root": "LUMAColor-Windows-x64-1.0.16",
+          "root": "LUMAColor-Windows-x64-1.0.17",
           "previous": [
+            {
+              "version": "1.0.16",
+              "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.16.zip",
+              "sha256": "a7f41cf8ed241858af5650d4bae2c18ea2c54d51785bef169369ab9193af8536",
+              "size": 646591,
+              "components": [
+                {
+                  "type": "ae-plugin",
+                  "source": "LUMAColor.aex"
+                },
+                {
+                  "type": "cep-extension",
+                  "source": "LUMAColorPanel",
+                  "signed": true,
+                  "cepVersions": [
+                    11,
+                    12
+                  ],
+                  "versionProbe": {
+                    "file": "CSXS/manifest.xml",
+                    "pattern": "ExtensionBundleVersion=\"([^\"]+)\""
+                  }
+                }
+              ],
+              "root": "LUMAColor-Windows-x64-1.0.16"
+            },
             {
               "version": "1.0.15",
               "url": "https://luma-license.luma-license-server.workers.dev/v1/packages/luma-color/LUMAColor-Windows-x64-1.0.15.zip",
@@ -205,7 +257,29 @@
           ]
         }
       },
-      "minManagerVersion": "0.2.2"
+      "minManagerVersion": "0.2.2",
+      "changelog": {
+        "1.0.17": {
+          "ko": "Windows에서 최종 렌더가 멈추거나 프리뷰가 검게 변하는 문제를 줄이도록 GPU 사용 방식을 바꿨습니다. GPU는 한 번에 한 프레임만 쓰고, 그래픽 메모리에 들어가지 않는 프레임은 CPU로 렌더하며, GPU 계산이 실패한 프레임은 CPU로 다시 그립니다. 렌더가 빨라졌습니다(결과는 그대로): AE 픽셀을 GPU와 바로 주고받고, 버퍼를 다음 프레임에 다시 쓰며, CPU 렌더는 여러 코어를 씁니다. Windows에서는 GPU 상태를 임시 폴더의 LUMAColor-gpu.log에 남깁니다.",
+          "en": "Changes how the GPU is used on Windows to reduce final renders that stall and previews that turn black. One frame uses the GPU at a time, a frame that does not fit the video memory renders on the CPU, and a frame whose GPU work fails is rendered again on the CPU. Rendering is faster with the same result: After Effects pixels go straight to and from the GPU, buffers are reused for the next frame, and the CPU renderer uses several cores. On Windows the GPU state is written to LUMAColor-gpu.log in the temp folder.",
+          "ja": "Windows で最終レンダリングが止まる、プレビューが黒くなる問題を減らすため、GPU の使い方を変更しました。GPU を使うのは一度に 1 フレームだけで、ビデオメモリに収まらないフレームは CPU でレンダリングし、GPU の計算に失敗したフレームは CPU で描き直します。レンダリングが速くなりました（結果は同じ）：After Effects のピクセルを GPU と直接やり取りし、バッファーを次のフレームで再利用し、CPU レンダリングは複数のコアを使います。Windows では GPU の状態を一時フォルダーの LUMAColor-gpu.log に記録します。"
+        },
+        "1.0.16": {
+          "ko": "GPU 오류가 반복되면 GPU를 다시 연결하고, 그래도 안 되면 잠시 CPU로 렌더합니다. Apply가 중간에 실패하면 이전 값과 키프레임으로 되돌립니다. 잘못된 프리셋은 고쳐서 불러오고 건너뛴 항목을 알려 줍니다. Film Negative의 채도를 0 아래로 내리면 AE에서도 에디터 프리뷰처럼 채도가 낮아집니다(이전에는 AE에서 무시됨).",
+          "en": "After repeated GPU errors LUMA Color reconnects the GPU and, if that fails, renders on the CPU for a while. A failed Apply restores the previous values and keyframes. Invalid presets are repaired on load and skipped items are reported. Film Negative Saturation below 0 now desaturates in After Effects as it does in the editor preview (it was ignored before).",
+          "ja": "GPU エラーが続くと GPU に再接続し、それでも失敗する場合はしばらく CPU でレンダリングします。Apply が途中で失敗すると元の値とキーフレームに戻します。不正なプリセットは修正して読み込み、スキップした項目を知らせます。Film Negative の彩度を 0 未満にすると、エディターのプレビューと同じく After Effects でも彩度が下がります（以前は無視されていました）。"
+        },
+        "1.0.15": {
+          "ko": "에디터 패널에 서명을 넣어, 디버그 모드(PlayerDebugMode) 없이 열립니다.",
+          "en": "The editor panel is now signed and opens without PlayerDebugMode.",
+          "ja": "エディターパネルが署名され、PlayerDebugMode なしで開きます。"
+        },
+        "1.0.14": {
+          "ko": "버튼을 눌러도 파란색·흰색 테두리가 생기지 않습니다. 일부 합성에서 나던 \"unsupported frame size\" 오류와 Edge Softness 반경 문제를 고쳤습니다.",
+          "en": "No more blue/white focus box when clicking buttons. Fixed the \"unsupported frame size\" error in some compositions and the Edge Softness radius.",
+          "ja": "ボタンを押しても青・白の枠が出なくなりました。一部のコンポジションで出ていた \"unsupported frame size\" エラーと Edge Softness の半径を修正しました。"
+        }
+      }
     },
     {
       "id": "luma-text-fill",
@@ -758,7 +832,7 @@
       }
     }
   ],
-  "serial": 39,
+  "serial": 40,
   "apps": [
     {
       "id": "render-manager",
